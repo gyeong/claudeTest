@@ -1,0 +1,15 @@
+# dependencies
+sample-webapp/node_modules/
+
+# build output
+sample-webapp/dist/
+
+# Claude Code memory (local only)
+.claude/
+
+# env
+.env
+.env.local
+
+# OS
+.DS_Store
